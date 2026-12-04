@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Posada ISSSTE Áreas Críticas</title>
-<meta name="description" content="Viernes 11 de diciembre, 5:00 pm, en Isla Izaro 2870. Confirma tu asistencia aquí antes del 3 de diciembre, 23:59 hrs.">
+<meta name="description" content="Viernes 11 de diciembre, 5:00 pm, en Isla Izaro 2870. Confirma tu asistencia aquí antes del lunes 7 de diciembre, 23:59 hrs.">
 <meta name="theme-color" content="#10261f">
 <meta name="robots" content="noindex, nofollow">
 
 <!-- Vista previa al compartir por WhatsApp. og:image debe ser la URL COMPLETA de og-image.png ya publicada. -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Posada ISSSTE Áreas Críticas 🎄">
-<meta property="og:description" content="Viernes 11 de diciembre, 5:00 pm, en Isla Izaro 2870. Confirma tu asistencia aquí antes del 3 de diciembre, 23:59 hrs.">
+<meta property="og:description" content="Viernes 11 de diciembre, 5:00 pm, en Isla Izaro 2870. Confirma tu asistencia aquí antes del lunes 7 de diciembre, 23:59 hrs.">
 <meta property="og:image" content="https://tomo930107-bit.github.io/posada_dic/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -493,7 +493,7 @@ footer strong { color: var(--vela); font-weight: 600; }
   <section class="rsvp" id="confirmar" aria-labelledby="tituloRsvp">
     <div id="bloqueForm">
       <h2 id="tituloRsvp">Confirma tu asistencia</h2>
-      <p class="intro">Nos ayuda a saber cuántos somos. Toma menos de un minuto. <strong>La confirmación cierra el 3 de diciembre a las 23:59 hrs.</strong></p>
+      <p class="intro">Nos ayuda a saber cuántos somos. Toma menos de un minuto. <strong>La confirmación cierra el lunes 7 de diciembre a las 23:59 hrs.</strong></p>
 
       <form id="formRsvp" novalidate>
         <div class="campo">
@@ -574,7 +574,7 @@ footer strong { color: var(--vela); font-weight: 600; }
    ========================================================= */
 const CONFIG = {
   // Pega aquí la URL de tu Apps Script (termina en /exec). Mientras esté vacía, el formulario funciona en modo de prueba.
-  SCRIPT_URL: "https://script.google.com/macros/library/d/17tepjUF4BRFAVxjn6Y8SZqXQsXpmSaUjSbkPsc3ZcaVN2y75TENN7snG/2",
+  SCRIPT_URL: "https://script.google.com/macros/s/AKfycbzm0ro1E2PZ4lcqDlL1ZUIM3PBq6c54kIfN2fyEGYvuwEwSZSglDFxJGrkr0GNdBeD36g/exec",
   // Domicilio que verán los invitados.
   DIRECCION: "Isla Izaro 2870",
   // Link público de la invitación (se usa en el texto de WhatsApp).
@@ -610,7 +610,7 @@ const TEXTO_WHATSAPP =
   "📍 " + CONFIG.DIRECCION + "\n" +
   "🍬 Habrá intercambio de bolos: lleva tu bolo de $200 pesos (taza con dulces, bolo de dulces, peluche, etc.).\n" +
   "🍻 Cada quien lleva lo que va a beber.\n\n" +
-  "Confirma tu asistencia antes del 3 de diciembre (23:59 hrs) aquí:\n" +
+  "Confirma tu asistencia antes del lunes 7 de diciembre (23:59 hrs) aquí:\n" +
   CONFIG.URL_INVITACION;
 $("btnWhatsapp").href = "https://wa.me/?text=" + encodeURIComponent(TEXTO_WHATSAPP);
 
